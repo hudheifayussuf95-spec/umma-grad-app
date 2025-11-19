@@ -42,6 +42,7 @@
                 android:layout_gravity="bottom|end"
                 android:src="@drawable/ic_baseline_add_24"
                 android:backgroundTint="@color/prime_col_dark"
+                android:visibility="gone"
                 app:tint="@android:color/white"
                 app:fabSize="normal"/>
 
@@ -49,8 +50,10 @@
                 android:id="@+id/rv"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
+                android:clipToPadding="false"
                 android:padding="8dp"
-                android:clipToPadding="false"/>
+                app:layout_anchor="@+id/progres_circular"
+                app:layout_anchorGravity="center" />
 
         </androidx.coordinatorlayout.widget.CoordinatorLayout>
 

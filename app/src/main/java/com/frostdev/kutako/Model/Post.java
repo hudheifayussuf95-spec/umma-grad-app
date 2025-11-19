@@ -2,12 +2,22 @@ package com.frostdev.kutako.Model;
 
 public class Post {
 
-    private String askedBy, data, postId, publisher, question, questionimage, topic;
+    private String askedBy;
+    private String data;
+    private String postId;
+    private String publisher;
+    private String question;
+    private String questionimage;
+    private String topic;
+    private String status;
 
+    // Default constructor required for Firebase
     public Post() {
     }
 
-    public Post(String askedBy, String data, String postId, String publisher, String question, String questionimage, String topic) {
+    // Constructor including the status field
+    public Post(String askedBy, String data, String postId, String publisher,
+                String question, String questionimage, String topic, String status) {
         this.askedBy = askedBy;
         this.data = data;
         this.postId = postId;
@@ -15,7 +25,10 @@ public class Post {
         this.question = question;
         this.questionimage = questionimage;
         this.topic = topic;
+        this.status = status;
     }
+
+    // Getters and setters
 
     public String getAskedBy() {
         return askedBy;
@@ -72,4 +85,13 @@ public class Post {
     public void setTopic(String topic) {
         this.topic = topic;
     }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
 }

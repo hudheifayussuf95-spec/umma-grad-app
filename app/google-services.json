@@ -1,44 +1,26 @@
 {
   "project_info": {
-    "project_number": "519832379534",
-    "project_id": "kutako-638dd",
-    "storage_bucket": "kutako-638dd.appspot.com"
+    "project_number": "42832900749",
+    "project_id": "hudheifa-grad-app",
+    "storage_bucket": "hudheifa-grad-app.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:519832379534:android:6cb476d104c8ed97dce9df",
+        "mobilesdk_app_id": "1:42832900749:android:e39c1b23d3b21a2b5ca8c4",
         "android_client_info": {
           "package_name": "com.frostdev.kutako"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "519832379534-61iq11th8nkusgccbd4m6bpk5a78ugd5.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.frostdev.kutako",
-            "certificate_hash": "bac0e2aeedbe7d337c74b3c2d44ede233c48e471"
-          }
-        },
-        {
-          "client_id": "519832379534-955a9e74g1p44rjcp6f8gs73q1miuqb4.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDuEiAkqTJVcXRIeJP51MjdnD2BLE81KfM"
+          "current_key": "AIzaSyCgyGTH5aFWIgFeNgXt0kyXCVoEMslAS8Y"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "519832379534-955a9e74g1p44rjcp6f8gs73q1miuqb4.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }

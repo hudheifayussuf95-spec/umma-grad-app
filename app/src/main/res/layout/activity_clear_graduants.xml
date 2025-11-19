@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Graduant Clearance Panel"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Input: Registration Number -->
+        <EditText
+            android:id="@+id/editRegNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Registration Number"
+            android:inputType="text" />
+
+        <!-- Search Button -->
+        <Button
+            android:id="@+id/btnSearchGraduant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search Graduant"
+            android:layout_marginTop="12dp" />
+
+        <!-- Notification / Status Message -->
+        <TextView
+            android:id="@+id/textClearanceNotification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@android:color/holo_red_dark"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            android:layout_marginTop="10dp" />
+
+        <!-- Student Info Section -->
+        <LinearLayout
+            android:id="@+id/studentDetailsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:id="@+id/textStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name: -" />
+
+            <TextView
+                android:id="@+id/textRegNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reg No: -" />
+
+            <TextView
+                android:id="@+id/textDepartment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Department: -" />
+
+            <TextView
+                android:id="@+id/textClearanceStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Clearance Status: -" />
+
+            <!-- Action Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnApprove"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Approve" />
+
+                <Button
+                    android:id="@+id/btnReject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Reject"
+                    android:layout_marginStart="16dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Graduant List Section (if needed later) -->
+        <LinearLayout
+            android:id="@+id/graduantListLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>

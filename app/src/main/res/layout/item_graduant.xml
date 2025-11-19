@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_marginBottom="8dp"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/textName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textRegNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reg No" />
+
+    <TextView
+        android:id="@+id/textProgram"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Program" />
+
+    <TextView
+        android:id="@+id/textClass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Class" />
+</LinearLayout>

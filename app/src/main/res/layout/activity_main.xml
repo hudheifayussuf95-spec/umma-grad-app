@@ -5,21 +5,51 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     android:background="@color/accent"
     tools:context=".MainActivity">
 
+    <!-- Top Image (scaled) -->
+    <ImageView
+        android:id="@+id/top_image"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/top_image"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="H,16:9"
+        app:layout_constraintBottom_toTopOf="@+id/title_splash"
+        android:contentDescription="Top Image" />
 
+    <!-- Center Text -->
     <TextView
         android:id="@+id/title_splash"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Kutako"
+        android:text="umma graduation"
         android:textColor="@color/prime_col"
         android:textSize="55sp"
         android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/top_image"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_image"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom Image (scaled) -->
+    <ImageView
+        android:id="@+id/bottom_image"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@drawable/bottom_image"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        app:layout_constraintTop_toBottomOf="@+id/title_splash"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="MissingConstraints" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="H,16:9"
+        android:contentDescription="Bottom Image" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

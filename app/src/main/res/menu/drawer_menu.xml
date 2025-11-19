@@ -8,24 +8,33 @@
         <item
             android:id="@+id/nav_my_questions"
             android:title="Home"
-            android:icon="@drawable/ic_baseline_home_24"/>
+            android:icon="@drawable/ic_baseline_home_24" />
+
         <item
             android:id="@+id/nav_tech"
-            android:title="Programming"
-            android:icon="@drawable/ic_baseline_settings_ethernet_24"/>
+            android:title="clearance status"
+            android:icon="@drawable/ic_baseline_settings_ethernet_24" />
+
         <item
             android:id="@+id/nav_edu"
-            android:title="Technology"
-            android:icon="@drawable/ic_baseline_computer_24"/>
+            android:title="book gown"
+            android:icon="@drawable/ic_baseline_computer_24" />
+
         <item
             android:id="@+id/nav_covid"
-            android:title="Education"
-            android:icon="@drawable/ic_baseline_menu_book_24"/>
+            android:title="graduants list"
+            android:icon="@drawable/ic_baseline_menu_book_24" />
+
+        <!-- ✅ New Clearance item -->
+        <item
+            android:id="@+id/nav_clearance"
+            android:title="Clearance"
+            android:icon="@drawable/ic_baseline_verified_user_24" />
+
         <item
             android:id="@+id/nav_free"
-            android:title="Random Question"
-            android:icon="@drawable/ic_baseline_free_breakfast_24"/>
-
+            android:title="report lost item"
+            android:icon="@drawable/ic_baseline_free_breakfast_24" />
     </group>
 
     <item android:title="Actions">
@@ -33,14 +42,12 @@
             <item
                 android:id="@+id/logout"
                 android:icon="@drawable/ic_baseline_exit_to_app_24"
-                android:title="Log out"/>
+                android:title="Log out" />
 
             <item
                 android:id="@+id/rate"
                 android:icon="@drawable/ic_baseline_bug_report_24"
-                android:title="Report Bug"/>
+                android:title="Report Bug" />
         </menu>
-
     </item>
-
 </menu>
